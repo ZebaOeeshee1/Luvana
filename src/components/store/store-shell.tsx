@@ -76,9 +76,6 @@ export function StoreHeader(): ReactElement {
       </div>
       <header className="site-header" data-scrolled={scrolled}>
         <div className="header-main">
-          <div className="header-greeting text-xs text-muted-foreground">
-            Handmade happiness, just for you.
-          </div>
           <div className="mobile-menu">
             <Sheet>
               <SheetTrigger asChild>

@@ -1447,7 +1447,11 @@
     opacity: 0;
   }
 }
+/* Left header cell: always present so the logo stays centred; the menu button shows on small screens only. */
 .mobile-menu {
+  display: flex;
+}
+.mobile-menu > * {
   display: none;
 }
 
@@ -1541,11 +1545,8 @@
     padding: 0 20px;
     height: 72px;
   }
-  .header-greeting {
-    display: none;
-  }
-  .mobile-menu {
-    display: flex;
+  .mobile-menu > * {
+    display: inline-flex;
   }
   .nav-row {
     display: none;
